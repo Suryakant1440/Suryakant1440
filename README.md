@@ -12,14 +12,17 @@
 
 I'm a DevOps engineer with hands-on experience in Terraform, Azure, CI/CD, and infrastructure automation. I also build and experiment with Generative AI projects using modern LLM tooling and evaluation techniques.  
 Passionate about building reliable, secure, and reproducible infra; and applying GenAI to solve developer productivity and automation problems.  
-Key Skills 🛠️  
+
+### Key Skills 🛠️  
 Cloud &amp; Infra: Azure (AKS, VNet, Storage, Bastion), Terraform, ARM/Bicep  
 CI / CD: GitHub Actions, Docker, container registry, automated testing  
 Observability: Prometheus, Grafana, Azure Monitor, App Insights  
 Security: Managed identities, RBAC, Key Vault, secrets handling  
 GenAI &amp; ML: prompt engineering, model evaluation, inference orchestration  
 Languages &amp; Tools: Bash, PowerShell, Python, Git, Docker  
-Highlights &amp; Projects 🚀  
+
+### Highlights &amp; Projects 🚀  
+
 Surya_terraform — Terraform modules for Azure infra (resource groups, networking, VMs, Bastion). [Repo link]  
 GenAI experiments — notebooks and small services for prompt evaluation and model inference (list or link other repos you want pinned).  
 CI/CD templates — reusable GitHub Actions workflows for Terraform validate/plan/apply and model evaluation pipelines.
