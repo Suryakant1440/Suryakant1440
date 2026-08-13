@@ -23,7 +23,7 @@ Languages &amp; Tools: Bash, PowerShell, Python, Git, Docker
 
 ### Highlights &amp; Projects 🚀  
 
-Surya_terraform — Terraform modules for Azure infra (resource groups, networking, VMs, Bastion). [Repo link]  
+Surya_terraform — Terraform modules for Azure infra (resource groups, networking, VMs, Bastion). 
 GenAI experiments — notebooks and small services for prompt evaluation and model inference (list or link other repos you want pinned).  
 CI/CD templates — reusable GitHub Actions workflows for Terraform validate/plan/apply and model evaluation pipelines.
 
